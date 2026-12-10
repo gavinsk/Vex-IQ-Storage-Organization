@@ -10,45 +10,30 @@
   .label.right { justify-content: flex-end; }
   .label.left { justify-content: flex-start; }
   .label img { flex: none; }
+  .label.pair { padding: 0.1in 0; }
+  .half { flex: 1; height: 100%; display: flex; align-items: center; justify-content: center;
+          padding: 0 0.1in 0 0.15in; }
+  .half + .half { border-left: 0.5pt dashed #999; padding: 0 0.15in 0 0.1in; }
   /* On screen only: show the label outlines to check alignment. */
   @media screen { body { background: #ddd; } .page { background: #fff; margin: 0.25in auto; }
                    .label { outline: 1px dashed #bbb; border-radius: 4px; } }
 </style></head><body><section class="page">
-  <div class="label right" title="A1-1: 1x Wide, 1x1 Corner Connector" style="left:0.1875in;top:0.5000in">
-    <img src="../images/connectors/1x-wide-1x1-corner-connector.svg" alt="1x Wide, 1x1 Corner Connector" style="width:0.493in;height:0.339in"></div>
-  <div class="label left" title="A1-1: 2x Wide, 1x1 Offset Corner Connector" style="left:2.9375in;top:0.5000in">
-    <img src="../images/connectors/2x-wide-1x1-offset-corner-connector.svg" alt="2x Wide, 1x1 Offset Corner Connector" style="width:0.647in;height:0.556in"></div>
-  <div class="label right" title="A1-2: 1x Wide, 1x1 Offset Corner Connector" style="left:5.6875in;top:0.5000in">
-    <img src="../images/connectors/1x-wide-1x1-offset-corner-connector.svg" alt="1x Wide, 1x1 Offset Corner Connector" style="width:0.608in;height:0.319in"></div>
-  <div class="label right" title="A1-3: 2x Wide, 2x1 Corner Connector" style="left:0.1875in;top:1.5000in">
-    <img src="../images/connectors/2x-wide-2x1-corner-connector.svg" alt="2x Wide, 2x1 Corner Connector" style="width:0.791in;height:0.639in"></div>
-  <div class="label left" title="A1-3: 2x Wide, 2x1 Offset Corner Connector" style="left:2.9375in;top:1.5000in">
-    <img src="../images/connectors/2x-wide-2x1-offset-corner-connector.svg" alt="2x Wide, 2x1 Offset Corner Connector" style="width:0.957in;height:0.559in"></div>
-  <div class="label right" title="A1-4: 2x Wide, 1x2 Corner Connector" style="left:5.6875in;top:1.5000in">
-    <img src="../images/connectors/2x-wide-1x2-corner-connector.svg" alt="2x Wide, 1x2 Corner Connector" style="width:0.487in;height:0.640in"></div>
-  <div class="label right" title="A1-5: 2x Wide, 1x2 Offset Corner Connector" style="left:0.1875in;top:2.5000in">
-    <img src="../images/connectors/2x-wide-1x2-offset-corner-connector.svg" alt="2x Wide, 1x2 Offset Corner Connector" style="width:0.649in;height:0.646in"></div>
-  <div class="label right" title="A1-6: 2x Wide, 60 Degree Omni 1x2 Corner Connector" style="left:2.9375in;top:2.5000in">
-    <img src="../images/connectors/2x-wide-60-degree-omni-1x2-corner-connector.svg" alt="2x Wide, 60 Degree Omni 1x2 Corner Connector" style="width:0.894in;height:0.631in"></div>
-  <div class="label right" title="A1-7: Small Chassis Corner Connector" style="left:5.6875in;top:2.5000in">
-    <img src="../images/connectors/small-chassis-corner-connector.svg" alt="Small Chassis Corner Connector" style="width:0.490in;height:0.491in"></div>
-  <div class="label right" title="A1-8: Large Chassis Corner Connector" style="left:0.1875in;top:3.5000in">
-    <img src="../images/connectors/large-chassis-corner-connector.svg" alt="Large Chassis Corner Connector" style="width:0.786in;height:0.786in"></div>
-  <div class="label right" title="A2-1: 2x Wide, 2x2 Corner Connector" style="left:2.9375in;top:3.5000in">
-    <img src="../images/connectors/2x-wide-2x2-corner-connector.svg" alt="2x Wide, 2x2 Corner Connector" style="width:0.811in;height:0.656in"></div>
-  <div class="label right" title="A2-2: 2x Wide, 2x2 Corner Connector" style="left:5.6875in;top:3.5000in">
-    <img src="../images/connectors/2x-wide-2x2-corner-connector.svg" alt="2x Wide, 2x2 Corner Connector" style="width:0.811in;height:0.656in"></div>
-  <div class="label right" title="A2-3: 2x Wide, 2x2 Offset Corner Connector" style="left:0.1875in;top:4.5000in">
-    <img src="../images/connectors/2x-wide-2x2-offset-corner-connector.svg" alt="2x Wide, 2x2 Offset Corner Connector" style="width:0.944in;height:0.646in"></div>
-  <div class="label right" title="A2-4: 2x Wide, 3x2 Corner Connector" style="left:2.9375in;top:4.5000in">
-    <img src="../images/connectors/2x-wide-3x2-corner-connector.svg" alt="2x Wide, 3x2 Corner Connector" style="width:1.109in;height:0.644in"></div>
-  <div class="label right" title="A2-5: Double 2x Wide, 1x2 Corner Connector" style="left:5.6875in;top:4.5000in">
-    <img src="../images/connectors/double-2x-wide-1x2-corner-connector.svg" alt="Double 2x Wide, 1x2 Corner Connector" style="width:0.642in;height:0.647in"></div>
-  <div class="label left" title="A2-5: Double 2x Wide, 2x2 Corner Connector" style="left:0.1875in;top:5.5000in">
-    <img src="../images/connectors/double-2x-wide-2x2-corner-connector.svg" alt="Double 2x Wide, 2x2 Corner Connector" style="width:0.942in;height:0.639in"></div>
-  <div class="label right" title="A2-6: Double 2x Wide, 2x2 Double Offset Corner Connector" style="left:2.9375in;top:5.5000in">
-    <img src="../images/connectors/double-2x-wide-2x2-double-offset-corner-connector.svg" alt="Double 2x Wide, 2x2 Double Offset Corner Connector" style="width:1.248in;height:0.639in"></div>
-  <div class="label right" title="A2-7: Triple 2x Wide, 2x2 Corner Connector" style="left:5.6875in;top:5.5000in">
-    <img src="../images/connectors/triple-2x-wide-2x2-corner-connector.svg" alt="Triple 2x Wide, 2x2 Corner Connector" style="width:0.957in;height:0.800in"></div>
-  <div class="label right" title="A2-8: Triple 2x Wide, 2x2 Corner Connector" style="left:0.1875in;top:6.5000in">
-    <img src="../images/connectors/triple-2x-wide-2x2-corner-connector.svg" alt="Triple 2x Wide, 2x2 Corner Connector" style="width:0.957in;height:0.800in"></div></section></body></html>
+  <div class="label right" title="A1-1: 1x Wide, 1x1 Corner Connector" style="left:0.1875in;top:0.5000in"><img src="../images/connectors/1x-wide-1x1-corner-connector.svg" alt="1x Wide, 1x1 Corner Connector" style="width:0.493in;height:0.339in"></div>
+  <div class="label left" title="A1-1: 2x Wide, 1x1 Offset Corner Connector" style="left:2.9375in;top:0.5000in"><img src="../images/connectors/2x-wide-1x1-offset-corner-connector.svg" alt="2x Wide, 1x1 Offset Corner Connector" style="width:0.647in;height:0.556in"></div>
+  <div class="label right" title="A1-2: 1x Wide, 1x1 Offset Corner Connector" style="left:5.6875in;top:0.5000in"><img src="../images/connectors/1x-wide-1x1-offset-corner-connector.svg" alt="1x Wide, 1x1 Offset Corner Connector" style="width:0.608in;height:0.319in"></div>
+  <div class="label right" title="A1-3: 2x Wide, 2x1 Corner Connector" style="left:0.1875in;top:1.5000in"><img src="../images/connectors/2x-wide-2x1-corner-connector.svg" alt="2x Wide, 2x1 Corner Connector" style="width:0.791in;height:0.639in"></div>
+  <div class="label left" title="A1-3: 2x Wide, 2x1 Offset Corner Connector" style="left:2.9375in;top:1.5000in"><img src="../images/connectors/2x-wide-2x1-offset-corner-connector.svg" alt="2x Wide, 2x1 Offset Corner Connector" style="width:0.957in;height:0.559in"></div>
+  <div class="label right" title="A1-4: 2x Wide, 1x2 Corner Connector" style="left:5.6875in;top:1.5000in"><img src="../images/connectors/2x-wide-1x2-corner-connector.svg" alt="2x Wide, 1x2 Corner Connector" style="width:0.487in;height:0.640in"></div>
+  <div class="label right" title="A1-5: 2x Wide, 1x2 Offset Corner Connector" style="left:0.1875in;top:2.5000in"><img src="../images/connectors/2x-wide-1x2-offset-corner-connector.svg" alt="2x Wide, 1x2 Offset Corner Connector" style="width:0.649in;height:0.646in"></div>
+  <div class="label right" title="A1-6: 2x Wide, 60 Degree Omni 1x2 Corner Connector" style="left:2.9375in;top:2.5000in"><img src="../images/connectors/2x-wide-60-degree-omni-1x2-corner-connector.svg" alt="2x Wide, 60 Degree Omni 1x2 Corner Connector" style="width:0.894in;height:0.631in"></div>
+  <div class="label right" title="A1-7: Small Chassis Corner Connector" style="left:5.6875in;top:2.5000in"><img src="../images/connectors/small-chassis-corner-connector.svg" alt="Small Chassis Corner Connector" style="width:0.490in;height:0.491in"></div>
+  <div class="label right" title="A1-8: Large Chassis Corner Connector" style="left:0.1875in;top:3.5000in"><img src="../images/connectors/large-chassis-corner-connector.svg" alt="Large Chassis Corner Connector" style="width:0.786in;height:0.786in"></div>
+  <div class="label right" title="A2-1: 2x Wide, 2x2 Corner Connector" style="left:2.9375in;top:3.5000in"><img src="../images/connectors/2x-wide-2x2-corner-connector.svg" alt="2x Wide, 2x2 Corner Connector" style="width:0.811in;height:0.656in"></div>
+  <div class="label right" title="A2-2: 2x Wide, 2x2 Corner Connector" style="left:5.6875in;top:3.5000in"><img src="../images/connectors/2x-wide-2x2-corner-connector.svg" alt="2x Wide, 2x2 Corner Connector" style="width:0.811in;height:0.656in"></div>
+  <div class="label right" title="A2-3: 2x Wide, 2x2 Offset Corner Connector" style="left:0.1875in;top:4.5000in"><img src="../images/connectors/2x-wide-2x2-offset-corner-connector.svg" alt="2x Wide, 2x2 Offset Corner Connector" style="width:0.944in;height:0.646in"></div>
+  <div class="label right" title="A2-4: 2x Wide, 3x2 Corner Connector" style="left:2.9375in;top:4.5000in"><img src="../images/connectors/2x-wide-3x2-corner-connector.svg" alt="2x Wide, 3x2 Corner Connector" style="width:1.109in;height:0.644in"></div>
+  <div class="label right" title="A2-5: Double 2x Wide, 1x2 Corner Connector" style="left:5.6875in;top:4.5000in"><img src="../images/connectors/double-2x-wide-1x2-corner-connector.svg" alt="Double 2x Wide, 1x2 Corner Connector" style="width:0.642in;height:0.647in"></div>
+  <div class="label left" title="A2-5: Double 2x Wide, 2x2 Corner Connector" style="left:0.1875in;top:5.5000in"><img src="../images/connectors/double-2x-wide-2x2-corner-connector.svg" alt="Double 2x Wide, 2x2 Corner Connector" style="width:0.942in;height:0.639in"></div>
+  <div class="label right" title="A2-6: Double 2x Wide, 2x2 Double Offset Corner Connector" style="left:2.9375in;top:5.5000in"><img src="../images/connectors/double-2x-wide-2x2-double-offset-corner-connector.svg" alt="Double 2x Wide, 2x2 Double Offset Corner Connector" style="width:1.248in;height:0.639in"></div>
+  <div class="label right" title="A2-7: Triple 2x Wide, 2x2 Corner Connector" style="left:5.6875in;top:5.5000in"><img src="../images/connectors/triple-2x-wide-2x2-corner-connector.svg" alt="Triple 2x Wide, 2x2 Corner Connector" style="width:0.957in;height:0.800in"></div>
+  <div class="label right" title="A2-8: Triple 2x Wide, 2x2 Corner Connector" style="left:0.1875in;top:6.5000in"><img src="../images/connectors/triple-2x-wide-2x2-corner-connector.svg" alt="Triple 2x Wide, 2x2 Corner Connector" style="width:0.957in;height:0.800in"></div></section></body></html>

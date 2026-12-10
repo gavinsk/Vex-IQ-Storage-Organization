@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cart bin labels (Avery 5160)</title>
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .page { position: relative; width: 8.5in; height: 11in; page-break-after: always; overflow: hidden; }
+  .label { position: absolute; width: 2.625in; height: 1.0000in; display: flex; align-items: center;
+           padding: 0.1in 0.15in; }
+  .label.right { justify-content: flex-end; }
+  .label.left { justify-content: flex-start; }
+  .label img { flex: none; }
+  .label.pair { padding: 0.1in 0; }
+  .half { flex: 1; height: 100%; display: flex; align-items: center; justify-content: center;
+          padding: 0 0.1in 0 0.15in; }
+  .half + .half { border-left: 0.5pt dashed #999; padding: 0 0.15in 0 0.1in; }
+  /* On screen only: show the label outlines to check alignment. */
+  @media screen { body { background: #ddd; } .page { background: #fff; margin: 0.25in auto; }
+                   .label { outline: 1px dashed #bbb; border-radius: 4px; } }
+</style></head><body><section class="page">
+  <div class="label pair" style="left:0.1875in;top:0.5000in"><div class="half" title="A6-3: Pin Tool"><img src="../images/pins-standoffs/pin-tool.svg" alt="Pin Tool" style="width:1.062in;height:0.615in"></div><div class="half" title="A6-4: Pin Caddy"><img src="../images/pins-standoffs/pin-caddy.svg" alt="Pin Caddy" style="width:0.585in;height:0.800in"></div></div>
+  <div class="label pair" style="left:2.9375in;top:0.5000in"><div class="half" title="A6-5: 3x3 30 Degree Angle Beam"><img src="../images/beams-plates/3x3-30-degree-angle-beam.svg" alt="3x3 30 Degree Angle Beam" style="width:1.062in;height:0.463in"></div><div class="half" title="A6-5: 3x3 45 Degree Angle Beam"><img src="../images/beams-plates/3x3-45-degree-angle-beam.svg" alt="3x3 45 Degree Angle Beam" style="width:1.062in;height:0.591in"></div></div>
+  <div class="label pair" style="left:5.6875in;top:0.5000in"><div class="half" title="A6-5: 3x3 60 Degree Angle Beam"><img src="../images/beams-plates/3x3-60-degree-angle-beam.svg" alt="3x3 60 Degree Angle Beam" style="width:1.062in;height:0.731in"></div><div class="half" title="A7-1: 4x12 Plate"><img src="../images/beams-plates/4x12-plate.png" alt="4x12 Plate" style="width:1.062in;height:0.558in"></div></div>
+  <div class="label pair" style="left:0.1875in;top:1.5000in"><div class="half" title="A7-1: 4x8 Plate"><img src="../images/beams-plates/4x8-plate.svg" alt="4x8 Plate" style="width:0.404in;height:0.800in"></div><div class="half" title="A7-2: 3x4 Tee Beam"><img src="../images/beams-plates/3x4-tee-beam.svg" alt="3x4 Tee Beam" style="width:1.059in;height:0.800in"></div></div>
+  <div class="label pair" style="left:2.9375in;top:1.5000in"><div class="half" title="A7-2: 3x3 Plus Gusset Beam"><img src="../images/beams-plates/3x3-plus-gusset-beam.png" alt="3x3 Plus Gusset Beam" style="width:1.062in;height:0.751in"></div><div class="half" title="A7-3: 3x5 Right Angle Beam"><img src="../images/beams-plates/3x5-right-angle-beam.svg" alt="3x5 Right Angle Beam" style="width:1.062in;height:0.645in"></div></div>
+  <div class="label pair" style="left:5.6875in;top:1.5000in"><div class="half" title="A7-4: 4x4 Offset Right Angle Beam"><img src="../images/beams-plates/4x4-offset-right-angle-beam.svg" alt="4x4 Offset Right Angle Beam" style="width:0.801in;height:0.800in"></div><div class="half" title="A7-5: 2x3 Right Angle Beam"><img src="../images/beams-plates/2x3-right-angle-beam.svg" alt="2x3 Right Angle Beam" style="width:1.062in;height:0.720in"></div></div></section></body></html>
