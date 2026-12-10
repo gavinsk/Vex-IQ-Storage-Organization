@@ -3,7 +3,7 @@
     "name": "Rolling Cart",
     "sides": [
       { "id": "A", "name": "Side A", "purpose": "Structure & connections" },
-      { "id": "B", "name": "Side B", "purpose": "Motion, hardware & sensors" }
+      { "id": "B", "name": "Side B", "purpose": "Motion & hardware" }
     ],
     "idFormat": "{side}{row}-{col}",
     "binGroups": [

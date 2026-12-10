@@ -116,6 +116,7 @@ def label_pictures(contents):
 
 def label_html(drawer, contents, i):
     col, row = i % COLS, (i // COLS) % ROWS
+    contents = [p for p in contents if p["location"] == drawer] or contents   # pictures: this drawer's own parts
     num = int(drawer[len(prefix):])
     text = contents[0]["binLabel"] or " + ".join(p["name"] for p in contents)
     main, _, sub = text.partition(" (")

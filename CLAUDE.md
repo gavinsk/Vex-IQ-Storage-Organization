@@ -34,7 +34,7 @@
 
 **Open questions for Gavin**
 - **1x3 Beam (A3-4, qty 8):** listed only in the 4 PLTW EES VEX IQ Kits (228-7340, 2 each). Gavin hasn't found any yet. If he can't, lower the quantity or remove the part.
-- **EES Rack Gear / Linear Slide Bracket (B2-6) vs. Linear Motion Pack parts (B7-1/B7-2):** kept separate (the EES rack looks like an older design). Merge only if Gavin confirms they're identical.
+- **EES Rack Gear / Linear Slide Bracket (B7-3/B7-4) vs. Linear Motion Pack parts (B7-1/B7-2):** kept separate (the EES rack looks like an older design). Merge only if Gavin confirms they're identical.
 - **Poster sizes:** the 42 PNG/WebP images use estimated real-world widths (`ESTIMATED_WIDTH` in `tools/measure_images.py`). Adjust any that look wrong next to their neighbors.
 
 **Regenerating derived files after data changes**
@@ -93,15 +93,17 @@ Different sizes are different parts (1x4 Beam ≠ 1x6 Beam, 12T ≠ 36T).
 | Rolling cart, 2 identical sides (A, B) | Rows 1–4: 8 small bins each (6.46 × 4.09 × 2.99 in). Rows 5–7: 5 medium bins each (9.37 × 5.83 × 5 in) | `A1-1`…`A7-5`, `B1-1`…`B7-5` |
 | Akro-Mils organizer | 64 small drawers (layout assumed 8 across — change `cols` in `storage-layout.json` if wrong) | `AK01`…`AK64` |
 | Vertical hangers | Cables (long beams moved to Side A medium bins) | `V01`… |
-| External / protected | Brains, controllers, batteries, motors | `E01`… |
+| External / protected | Brains, controllers, batteries, motors, sensors | `E01`… |
 
 ID format for cart bins: side letter, row, position (`B6-3` = Side B, row 6, position 3).
 
 **Side A — structure:** rows 1–2 all corner and chassis connectors; row 3 1x beams; row 4 2x beams; medium bins (rows 5–7) hold long beams (2x10 through 2x20), plates, the smooth panel (A6-2), the Pin Tool (A6-3), the Pin Caddies (A6-4), and angle/tee/right-angle beams.
 
-**Side B — motion, hardware & sensors:** row 1 gears, row 2 sprockets + Optical/Distance Sensors (sharing B2-6), Bumper Switches and Touch LEDs; row 3 lock beams/plates, all four pitch shafts, belts, crank arm, worm gear, rubber bands; row 4 magnetic beams, standoff connectors, connector pins. Medium bins hold chain, XL turntable, wheels/tires/hubs, intake/traction, rope/spool, cable anchors, the EES rack gear + linear slide bracket (B6-5), Linear Motion Pack parts (B7-1, B7-2), and pulleys (B7-3, B7-4). B6-4 and B7-5 are empty.
+**Side B — motion & hardware** (Gavin's Side B re-layout, Dec 10, 2026): row 1 gears; row 2 sprockets (40T in B2-5 + B2-6), B2-7 and B2-8 empty; row 3 lock beams/plates, all four pitch shafts, crank arm (B3-5), worm gear + bracket (B3-6 + B3-7), rubber bands; row 4 magnetic beams, standoff connectors, connector pins. Medium bins: pulleys (B5-1 10/20mm + pulley tire, B5-2 30/40mm), wheels/tires/hubs, intake/traction, rope/spool, XL turntable (B6-3 + B6-4), chain (B6-5), Linear Motion Pack parts (B7-1, B7-2), EES rack gear + linear slide bracket (B7-3 + B7-4), cable anchors (B7-5). Belts moved to Akro-Mils AK49 (with a second stash of pulley tires).
 
-The Linear Motion Pack parts (228-2500-14xx) are a different system from the EES **Rack Gear** (228-3196-216) and **Linear Slide Bracket** (228-3196-217) in B2-6. Don't merge them unless Gavin confirms they're identical.
+**Sensors are in External / Protected storage** (Gavin, Dec 10, 2026), one bin each: E05 Bumper Switch, E06 Touch LED, E07 Optical Sensor, E08 Distance Sensor.
+
+The Linear Motion Pack parts (228-2500-14xx) are a different system from the EES **Rack Gear** (228-3196-216) and **Linear Slide Bracket** (228-3196-217) in B7-3/B7-4. Don't merge them unless Gavin confirms they're identical.
 
 For exactly what is in each bin, read `data/parts.json` or open the site's Storage map — **don't keep a separate copy of the bin list in this file**; it goes stale.
 
@@ -115,7 +117,7 @@ Not "one bin per part." Priority order: **frequency of use → ease of identific
 Explicit preferences:
 - All gears, all sprockets, all plates and beams that fit, and high-use connector pins → rolling small bins
 - Extra-long beams → vertical storage
-- Sensors: Bumper Switches and Touch LEDs each have their own small bin. **Gavin chose to put the Optical and Distance Sensors together in B2-6** (the apply script still warns about it; that's expected)
+- Sensors: in External / Protected storage, each in its own bin (E05–E08).
 
 ### High-volume parts
 
@@ -165,7 +167,7 @@ A part record:
 ```
 
 - `extraLocations` (optional): more bins holding the same part. Search, cards, the poster, the RETURN TO block, the mini map, and bin views all use every bin. Leave it out for single-bin parts.
-- `binLabel` should be identical for every part sharing a location (the bin view uses the first one). A part in several bins uses one label for all of them.
+- `binLabel` should be identical for every part sharing a location. A part in several bins has one label; a bin's label comes from a part whose **main** `location` is that bin (site, sheet, and drawer labels all do this), so e.g. AK49 shows the belts' label, not the pulley tire's.
 - `use`: 1–3 student-friendly sentences on what the part does and how it connects, shown as **How it's used** in the part popup (replaced the Section line, Oct 2026). Drafted by Claude (Shaft Bushing text is Gavin's); **Gavin reviewed and approved the original 162 (Oct 9, 2026)**. Write new parts' descriptions in the same style; Gavin's wording wins on any edit.
 - `buildList` (optional, `true`): the part appears in the Build List tab. `cost` is its price per piece (Build List only); `costEstimate: true` marks an estimate. Build-list links key parts by their **first** part number, so don't reorder `partNumbers` on Build List parts. Parts in a `data/build-list-groups.json` group (matched by `category` or a `parts` name list) are counted as the group instead.
 - `section` is from the original storage plan and no longer matches the Oct 2026 layout. It is no longer displayed; ask Gavin before relying on it.
@@ -240,7 +242,7 @@ Before modifying storage assignments:
 - every part number is still searchable
 - no unrelated parts accidentally share a location
 - cart IDs fit the geometry (rows 1–4 × 8, rows 5–7 × 5; sides A/B)
-- sensors stay in separate bins, except Optical + Distance in B2-6 (Gavin's choice)
+- sensors stay in separate bins (E05–E08)
 - every `image` path exists
 - site works when served statically with relative paths
 

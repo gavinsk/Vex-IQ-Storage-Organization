@@ -103,9 +103,13 @@ function placeName(loc) {
   return p.zone === "akro" ? `drawer ${p.num} (${loc})` : loc;
 }
 
+// A part kept in several bins has one binLabel, so take the label from a part
+// whose main bin this is (e.g. AK49 = belts, not the pulley tire also kept there).
 function binLabel(loc) {
   const parts = state.bins.get(loc);
-  return parts ? parts[0].binLabel || parts.map(p => p.name).join(" + ") : "Empty / reserve";
+  if (!parts) return "Empty / reserve";
+  const main = parts.find(p => p.location === loc) || parts[0];
+  return main.binLabel || parts.map(p => p.name).join(" + ");
 }
 
 // Every bin a part lives in: its main `location` plus any `extraLocations` (high-volume parts split across bins).

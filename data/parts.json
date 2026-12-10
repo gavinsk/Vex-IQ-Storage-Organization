@@ -918,7 +918,7 @@
     "partNumbers": [
       "228-2500-158"
     ],
-    "location": "B6-3",
+    "location": "B7-5",
     "storage": "Rolling - Medium",
     "binLabel": "Cable Anchors",
     "quantity": 121,
@@ -1138,7 +1138,7 @@
       "228-2500-230",
       "228-3616-230"
     ],
-    "location": "B5-1",
+    "location": "B6-5",
     "storage": "Rolling - Medium",
     "binLabel": "Chain Links",
     "quantity": 1383,
@@ -1153,7 +1153,10 @@
     "partNumbers": [
       "228-3944-202"
     ],
-    "location": "B5-2",
+    "location": "B6-3",
+    "extraLocations": [
+      "B6-4"
+    ],
     "storage": "Rolling - Medium",
     "binLabel": "XL Turntable System",
     "quantity": 16,
@@ -1171,7 +1174,10 @@
     "partNumbers": [
       "228-3616-199"
     ],
-    "location": "B5-2",
+    "location": "B6-3",
+    "extraLocations": [
+      "B6-4"
+    ],
     "storage": "Rolling - Medium",
     "binLabel": "XL Turntable System",
     "quantity": 48,
@@ -1186,7 +1192,10 @@
     "partNumbers": [
       "228-3944-200"
     ],
-    "location": "B5-2",
+    "location": "B6-3",
+    "extraLocations": [
+      "B6-4"
+    ],
     "storage": "Rolling - Medium",
     "binLabel": "XL Turntable System",
     "quantity": 16,
@@ -1276,7 +1285,10 @@
     "partNumbers": [
       "228-3196-217"
     ],
-    "location": "B6-5",
+    "location": "B7-3",
+    "extraLocations": [
+      "B7-4"
+    ],
     "storage": "Rolling - Medium",
     "binLabel": "Rack Gear + Linear Slide Bracket",
     "quantity": 16,
@@ -1291,7 +1303,10 @@
     "partNumbers": [
       "228-3196-216"
     ],
-    "location": "B6-5",
+    "location": "B7-3",
+    "extraLocations": [
+      "B7-4"
+    ],
     "storage": "Rolling - Medium",
     "binLabel": "Rack Gear + Linear Slide Bracket",
     "quantity": 32,
@@ -1360,7 +1375,7 @@
     ],
     "location": "B3-1",
     "storage": "Rolling - Small",
-    "binLabel": "Center Lock Beam + Lock Plates",
+    "binLabel": "Shaft Lock Plates (1x3 + 2x2)",
     "quantity": 44,
     "category": "Beams & Plates",
     "section": "Locking Structure",
@@ -1378,7 +1393,7 @@
     ],
     "location": "B3-1",
     "storage": "Rolling - Small",
-    "binLabel": "Center Lock Beam + Lock Plates",
+    "binLabel": "Shaft Lock Plates (1x3 + 2x2)",
     "quantity": 32,
     "category": "Beams & Plates",
     "section": "Locking Structure",
@@ -1431,7 +1446,7 @@
     ],
     "location": "B3-1",
     "storage": "Rolling - Small",
-    "binLabel": "Center Lock Beam + Lock Plates",
+    "binLabel": "Shaft Lock Plates (1x3 + 2x2)",
     "quantity": 32,
     "category": "Beams & Plates",
     "section": "Locking Structure",
@@ -1558,7 +1573,10 @@
     "partNumbers": [
       "228-3196-220"
     ],
-    "location": "B3-7",
+    "location": "B3-6",
+    "extraLocations": [
+      "B3-7"
+    ],
     "storage": "Rolling - Small",
     "binLabel": "Worm Gear + Bracket",
     "quantity": 24,
@@ -1573,7 +1591,10 @@
     "partNumbers": [
       "228-3196-219"
     ],
-    "location": "B3-7",
+    "location": "B3-6",
+    "extraLocations": [
+      "B3-7"
+    ],
     "storage": "Rolling - Small",
     "binLabel": "Worm Gear + Bracket",
     "quantity": 8,
@@ -1590,7 +1611,7 @@
     "partNumbers": [
       "228-2500-246"
     ],
-    "location": "B3-6",
+    "location": "B3-5",
     "storage": "Rolling - Small",
     "binLabel": "1x4 Crank Arm / 23T Gear",
     "quantity": 22,
@@ -1680,6 +1701,9 @@
       "228-3450-237"
     ],
     "location": "B2-5",
+    "extraLocations": [
+      "B2-6"
+    ],
     "storage": "Rolling - Small",
     "binLabel": "40T Sprocket",
     "quantity": 16,
@@ -1696,7 +1720,7 @@
     "partNumbers": [
       "228-3196-163"
     ],
-    "location": "B7-3",
+    "location": "B5-1",
     "storage": "Rolling - Medium",
     "binLabel": "Pulleys: 10mm + 20mm",
     "quantity": 16,
@@ -1713,7 +1737,7 @@
     "partNumbers": [
       "228-3196-164"
     ],
-    "location": "B7-3",
+    "location": "B5-1",
     "storage": "Rolling - Medium",
     "binLabel": "Pulleys: 10mm + 20mm",
     "quantity": 16,
@@ -1730,9 +1754,12 @@
     "partNumbers": [
       "228-3447-207"
     ],
-    "location": "B3-5",
-    "storage": "Rolling - Small",
-    "binLabel": "Belts (30–60mm) + Pulley Tire",
+    "location": "B5-1",
+    "extraLocations": [
+      "AK49"
+    ],
+    "storage": "Rolling - Medium",
+    "binLabel": "Pulleys: 10mm + 20mm",
     "quantity": 16,
     "category": "Pulleys & Belts",
     "section": "Pulleys + Belts",
@@ -1745,7 +1772,7 @@
     "partNumbers": [
       "228-3196-165"
     ],
-    "location": "B7-4",
+    "location": "B5-2",
     "storage": "Rolling - Medium",
     "binLabel": "Pulleys: 30mm + 40mm",
     "quantity": 16,
@@ -1762,7 +1789,7 @@
     "partNumbers": [
       "228-3196-166"
     ],
-    "location": "B7-4",
+    "location": "B5-2",
     "storage": "Rolling - Medium",
     "binLabel": "Pulleys: 30mm + 40mm",
     "quantity": 16,
@@ -1779,8 +1806,8 @@
     "partNumbers": [
       "228-3447-221"
     ],
-    "location": "B3-5",
-    "storage": "Rolling - Small",
+    "location": "AK49",
+    "storage": "Akro-Mils Drawer",
     "binLabel": "Belts (30–60mm) + Pulley Tire",
     "quantity": 16,
     "category": "Pulleys & Belts",
@@ -1794,8 +1821,8 @@
     "partNumbers": [
       "228-3447-222"
     ],
-    "location": "B3-5",
-    "storage": "Rolling - Small",
+    "location": "AK49",
+    "storage": "Akro-Mils Drawer",
     "binLabel": "Belts (30–60mm) + Pulley Tire",
     "quantity": 16,
     "category": "Pulleys & Belts",
@@ -1809,8 +1836,8 @@
     "partNumbers": [
       "228-3447-223"
     ],
-    "location": "B3-5",
-    "storage": "Rolling - Small",
+    "location": "AK49",
+    "storage": "Akro-Mils Drawer",
     "binLabel": "Belts (30–60mm) + Pulley Tire",
     "quantity": 16,
     "category": "Pulleys & Belts",
@@ -1824,8 +1851,8 @@
     "partNumbers": [
       "228-3447-224"
     ],
-    "location": "B3-5",
-    "storage": "Rolling - Small",
+    "location": "AK49",
+    "storage": "Akro-Mils Drawer",
     "binLabel": "Belts (30–60mm) + Pulley Tire",
     "quantity": 16,
     "category": "Pulleys & Belts",
@@ -2512,8 +2539,8 @@
     "partNumbers": [
       "228-2677-000"
     ],
-    "location": "B2-7",
-    "storage": "Rolling - Small",
+    "location": "E05",
+    "storage": "External / Protected",
     "binLabel": "Bumper Switches",
     "quantity": 11,
     "category": "Sensors",
@@ -2527,9 +2554,9 @@
     "partNumbers": [
       "228-7106-000"
     ],
-    "location": "B2-6",
-    "storage": "Rolling - Small",
-    "binLabel": "Optical + Distance Sensors",
+    "location": "E08",
+    "storage": "External / Protected",
+    "binLabel": "Distance Sensors",
     "quantity": 11,
     "category": "Sensors",
     "section": "Sensors + Indicators",
@@ -2542,9 +2569,9 @@
     "partNumbers": [
       "228-7082-000"
     ],
-    "location": "B2-6",
-    "storage": "Rolling - Small",
-    "binLabel": "Optical + Distance Sensors",
+    "location": "E07",
+    "storage": "External / Protected",
+    "binLabel": "Optical Sensors",
     "quantity": 11,
     "category": "Sensors",
     "section": "Sensors + Indicators",
@@ -2557,8 +2584,8 @@
     "partNumbers": [
       "228-3010-000"
     ],
-    "location": "B2-8",
-    "storage": "Rolling - Small",
+    "location": "E06",
+    "storage": "External / Protected",
     "binLabel": "Touch LEDs",
     "quantity": 11,
     "category": "Sensors",

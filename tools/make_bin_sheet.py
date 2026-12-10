@@ -71,7 +71,8 @@ for cell in ws[1]:
     cell.font, cell.fill = head, head_fill
 for bin_id, zone in bins:
     contents = by_bin.get(bin_id, [])
-    label = contents[0]["binLabel"] if contents else ""
+    main = next((p for p in contents if p["location"] == bin_id), contents[0]) if contents else None
+    label = main["binLabel"] if main else ""   # label of a part whose main bin this is
     ws.append([bin_id, zone, label] + [p["name"] for p in contents])
     fill = next((f for k, f in zone_fills.items() if zone.startswith(k)), other_fill)
     for col in (1, 2):
