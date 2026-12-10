@@ -284,7 +284,7 @@
     ],
     "location": "A6-2",
     "storage": "Rolling - Medium",
-    "binLabel": "2x8 Smooth Panel + Pin Tool",
+    "binLabel": "2x8 Smooth Panel",
     "quantity": 11,
     "category": "Beams & Plates",
     "section": "Structure",
@@ -2572,15 +2572,28 @@
     "partNumbers": [
       "228-4035-000"
     ],
-    "location": "A6-2",
+    "location": "A6-3",
     "storage": "Rolling - Medium",
-    "binLabel": "2x8 Smooth Panel + Pin Tool",
+    "binLabel": "Pin Tool",
     "quantity": 11,
     "category": "Pins & Standoffs",
     "section": "Tools",
     "type": "Tools",
     "use": "The pin tool removes connector pins and pries apart parts that are snapped tightly together, without damaging the parts or your fingers.",
     "image": "images/pins-standoffs/pin-tool.svg"
+  },
+  {
+    "name": "Pin Caddy",
+    "partNumbers": [],
+    "location": "A6-4",
+    "storage": "Rolling - Medium",
+    "binLabel": "Pin Caddy",
+    "quantity": 13,
+    "category": "Pins & Standoffs",
+    "section": "Tools",
+    "type": "Tools",
+    "use": "A pin caddy is a small box with compartments of connector pins and other small parts. Take one to your table so you don't have to keep going back to the cart for pins, and return it to the cart when you clean up.",
+    "image": "images/pins-standoffs/pin-caddy.svg"
   },
   {
     "name": "1x5 Linear Motion Beam",

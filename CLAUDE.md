@@ -17,7 +17,8 @@
 - **Live on GitHub Pages (Oct 9, 2026):** public repo `gavinsk/Vex-IQ-Storage-Organization` (Gavin kept this name) → **https://gavinsk.github.io/Vex-IQ-Storage-Organization/**. Publishing = commit + Sync in VS Code. Commits use his GitHub no-reply email (repo-local git config).
 - **"Works with" links** in the part popup: clickable thumbnails of related parts (rack gear ↔ slide bracket, pulleys ↔ belts, hub ↔ tire, motor shafts ↔ Smart Motor…), defined as groups in `data/related.json` (`{note, parts:[…]}` = all linked to each other; `{note, a:[…], b:[…]}` = every a ↔ every b). Links are always two-way; unknown names log a console warning. Drafted by Claude for Gavin's review.
 - **Build List tab** (bill of materials + cost): teams count the parts marked `"buildList": true` (84 — Gavin's rule, Oct 19 2026: all gears incl. every rack gear but no rack/linear brackets, all sprockets, all pulleys (not the tire add-on), all beams and plates 3+ long (incl. lock beams, linear motion beams) plus the 2x2 Beam and 2x2 Round Lock Beam, lock plates, angle/tee/gusset beams, **all standoffs, all shafts (metal, motor, capped, plastic)**; smooth panel, magnetic beams, 1x1/1x2 beams, worm bracket excluded) **plus groups** from `data/build-list-groups.json` that count similar parts as one item (**"Corner Connector (any type)"** = all 17 corner connectors, $0.15 = average of the sheet's corner-connector prices). Each item shows price each, line cost, and total; **cost appears only on the Build List** (Gavin's rule). Prices: `cost` in parts.json from Gavin's EES price sheet (Google Sheet "ees_231_VEX_IQ_Price_Sheet (1)", id 1RPG5iW6fS58hwIXDCvRVARt7sMVQi7Auy6WLu5guSJg); the sheet's Worm Bracket part number (228-2500-220) is wrong per Gavin — that number is the Double 2x Wide, 2x2 Corner Connector, as parts.json has it; parts not on the sheet have estimated prices following its size pattern and `"costEstimate": true` (shown with *). Lists are named by project, saved per browser in `localStorage` (several per MacBook, picker) and reopenable anywhere via **Save link** (`#bom=` base64url JSON of `{t: title, i: [[key, qty]…]}`, key = first part number, or `g:<group id>`; reopening an older link asks before replacing a same-named list). Warns when a list needs more than the room has; Copy list / Print (print shows only the list, with costs). A Build List part's popup has "+ Add to build list" (group members add to their group). No class-wide view of other teams' lists (would need a Google Sheet via Apps Script — Gavin chose to start without it).
-- All 162 parts have images (see **Images** below)
+- All 163 parts have images (see **Images** below)
+- **Pin Caddy (Dec 10, 2026):** new part, qty 13, in A6-4 — small 6-compartment boxes of pins students take to their tables. No part number. Image is a VEX-poster-style SVG drawn by `tools/make_pin_caddy_svg.py`, traced from Gavin's overhead photo (`docs/pin-caddy-overhead-IMG_2592.jpeg`) with VEX pin SVGs inside; true scale (~135 × 190 mm, estimated from the pins in the photo — confirm with Gavin). Pin Tool moved to its own bin A6-3. `use` text drafted by Claude, not yet reviewed by Gavin.
 - Reference files moved into `docs/`
 
 **Next**
@@ -64,7 +65,7 @@ Owner: Gavin, a high school engineering/science teacher. Students use the site o
 
 Based on **11 × VEX IQ Robotics Kits + 4 × PLTW EES VEX IQ Kits + 4 × PLTW EES Supplemental Kits + 6 × Linear Motion Packs (228-7887)**. Do not revert to a one-kit assumption.
 
-**162 normalized physical parts.** Sanity-check totals: 1x1 Connector Pin 3,391 · 1x2 Connector Pin 823 · 2x2 Connector Pin 311 · 12T Gear 234 · Washer 536 · Rubber Shaft Collar 472 · Chain Link 1,383 · each sensor 11.
+**163 parts** (162 normalized VEX parts + the classroom Pin Caddy). Sanity-check totals: 1x1 Connector Pin 3,391 · 1x2 Connector Pin 823 · 2x2 Connector Pin 311 · 12T Gear 234 · Washer 536 · Rubber Shaft Collar 472 · Chain Link 1,383 · each sensor 11.
 
 If a quantity looks suspicious, verify it against `docs/VEX_IQ_Storage_Plan_Physical_Cart_Layout.xlsx` before changing it. (The workbook still uses the old `BM`/`A##` location IDs; the website doesn't read it.)
 
@@ -94,7 +95,7 @@ Different sizes are different parts (1x4 Beam ≠ 1x6 Beam, 12T ≠ 36T).
 
 ID format for cart bins: side letter, row, position (`B6-3` = Side B, row 6, position 3).
 
-**Side A — structure:** rows 1–2 all corner and chassis connectors; row 3 1x beams; row 4 2x beams; medium bins (rows 5–7) hold long beams (2x10 through 2x20), plates, the smooth panel + pin tool, and angle/tee/right-angle beams. A6-3 and A6-4 are empty.
+**Side A — structure:** rows 1–2 all corner and chassis connectors; row 3 1x beams; row 4 2x beams; medium bins (rows 5–7) hold long beams (2x10 through 2x20), plates, the smooth panel (A6-2), the Pin Tool (A6-3), the Pin Caddies (A6-4), and angle/tee/right-angle beams.
 
 **Side B — motion, hardware & sensors:** row 1 gears, row 2 sprockets + Optical/Distance Sensors (sharing B2-6), Bumper Switches and Touch LEDs; row 3 lock beams/plates, all four pitch shafts, belts, crank arm, worm gear, rubber bands; row 4 magnetic beams, standoff connectors, connector pins. Medium bins hold chain, XL turntable, wheels/tires/hubs, intake/traction, rope/spool, cable anchors, the EES rack gear + linear slide bracket (B6-5), Linear Motion Pack parts (B7-1, B7-2), and pulleys (B7-3, B7-4). B6-4 and B7-5 are empty.
 
@@ -126,7 +127,7 @@ A location doesn't guarantee the whole quantity fits (1x1 Connector Pins: 3,391)
 index.html              page structure only — no data
 css/style.css
 js/app.js               search, cards, bin views, storage map, deep links
-data/parts.json         source of truth (162 parts)
+data/parts.json         source of truth (163 parts)
 data/storage-layout.json  physical geometry only (cart rows/cols, Akro-Mils count, zones)
 data/categories.json    Part Finder: panel order, panel width (span), order of types
 data/related.json       "Works with" groups of parts that go together (by part name)
@@ -163,7 +164,7 @@ A part record:
 
 - `extraLocations` (optional): more bins holding the same part. Search, cards, the poster, the RETURN TO block, the mini map, and bin views all use every bin. Leave it out for single-bin parts.
 - `binLabel` should be identical for every part sharing a location (the bin view uses the first one). A part in several bins uses one label for all of them.
-- `use`: 1–3 student-friendly sentences on what the part does and how it connects, shown as **How it's used** in the part popup (replaced the Section line, Oct 2026). Drafted by Claude (Shaft Bushing text is Gavin's); **Gavin reviewed and approved all 162 (Oct 9, 2026)**. Write new parts' descriptions in the same style; Gavin's wording wins on any edit.
+- `use`: 1–3 student-friendly sentences on what the part does and how it connects, shown as **How it's used** in the part popup (replaced the Section line, Oct 2026). Drafted by Claude (Shaft Bushing text is Gavin's); **Gavin reviewed and approved the original 162 (Oct 9, 2026)**. Write new parts' descriptions in the same style; Gavin's wording wins on any edit.
 - `buildList` (optional, `true`): the part appears in the Build List tab. `cost` is its price per piece (Build List only); `costEstimate: true` marks an estimate. Build-list links key parts by their **first** part number, so don't reorder `partNumbers` on Build List parts. Parts in a `data/build-list-groups.json` group (matched by `category` or a `parts` name list) are counted as the group instead.
 - `section` is from the original storage plan and no longer matches the Oct 2026 layout. It is no longer displayed; ask Gavin before relying on it.
 - `type` is the Part Finder subgroup within a category (e.g. 1x Beams, Idler Pins). A new type appears automatically; add it to that category's `types` in `categories.json` to control its order.
@@ -189,13 +190,14 @@ A part record:
 
 ## Images
 
-All 162 parts have images; provenance for each is in `images/manifest.json`.
+All 163 parts have images; provenance for each is in `images/manifest.json`.
 
 - **118 official VEX SVGs** from the VEX IQ Gen 2 parts catalog (https://www.vexrobotics.com/parts/228-7755) — individual SVGs or parts cropped out of VEX composite SVGs.
   - Composite crops were identified by **measured geometry** (hole count, length, gear/sprocket diameter, bend angle), then cross-checked against VEX's own "listed top-down" kit-page order. The image-source CSV's composite positions were often wrong — don't trust them.
   - Corner-connector naming is easy to swap: in VEX's composites, **1x2** connectors are 2 rows of pins with stacked holes; **2x1** connectors are single-row with holes extending outward.
 - **32 PNGs** extracted from the EES kit PDFs (`docs/ees-parts-lists/`, 228-7340 and 228-7341), matched to parts by table row. Low resolution (~100–220 px). Pulley pictures are scaled to fit their rows, so their sizes couldn't be cross-checked.
 - **Cable Anchor**: VEX product render (WebP) supplied by Gavin.
+- **Pin Caddy**: SVG drawn by `tools/make_pin_caddy_svg.py` from Gavin's overhead photo (box traced, contents use VEX pin SVGs). Re-run it after editing. `measure_images.py` also reads JPEG sizes if a photo is ever used.
 - **Gavin's DXF drawings** (isometric line art, preferred over VEX/EES pictures for these parts at his request): Shaft Bushing, Rubber Shaft Collar, 0.5x Pitch Standoff Extender. Convert new ones with `tools/dxf_to_svg.py` (needs ezdxf in a scratch venv), add the part to `ESTIMATED_WIDTH` in `tools/measure_images.py`, update `images/manifest.json`.
 - **Linear Motion Pack (8 parts, `images/linear-motion/`)**: 5 cropped from VEX Library Competition Kit diagrams (`docs/Linear Motion 1X Pictures_files/image12.png`, `docs/Gears Image with 1x Rack Gear.png`); the 1x20 rack, 1x6 rack, and 1x5 beam are cropped from the 228-7887 product photo (identified by group count and length). Replace with VEX SVGs if they become available.
 

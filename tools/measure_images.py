@@ -59,6 +59,16 @@ def raster_aspect(path):
     elif path.suffix == ".webp" and data[12:16] == b"VP8L":
         b = int.from_bytes(data[21:25], "little")
         w, h = (b & 0x3FFF) + 1, ((b >> 14) & 0x3FFF) + 1
+    elif path.suffix in (".jpg", ".jpeg"):
+        i = 2
+        while i < len(data):  # walk JPEG segments to the frame header (SOF)
+            marker, length = data[i + 1], struct.unpack(">H", data[i + 2:i + 4])[0]
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                h, w = struct.unpack(">HH", data[i + 5:i + 9])
+                break
+            i += 2 + length
+        else:
+            return None
     else:
         return None
     return h / w

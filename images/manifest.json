@@ -1623,5 +1623,12 @@
     "source": "docs/Linear Motion 1X Pictures_files/image12.png (VEX Library 'Understanding the VEX IQ (2nd gen) Competition Kit', Linear Motion diagram)",
     "sourceType": "official VEX Library diagram (PNG)",
     "crop": "diagram crop, labeled '1x Pitch Linear Motion Bracket (Snap)'"
+  },
+  {
+    "name": "Pin Caddy",
+    "partNumbers": [],
+    "image": "images/pins-standoffs/pin-caddy.svg",
+    "source": "Drawn in VEX poster style by tools/make_pin_caddy_svg.py, traced from Gavin's overhead photo (docs/pin-caddy-overhead-IMG_2592.jpeg); pins are VEX SVGs (1x1, 2x2, 1x2 connector pins)",
+    "sourceType": "drawing traced from classroom photo"
   }
 ]
